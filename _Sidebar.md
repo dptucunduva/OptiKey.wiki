@@ -38,6 +38,7 @@
 * [Support for CommuniKate boards](https://github.com/OptiKey/OptiKey/wiki/Support-for-CommuniKate-boards)
 * [Look to scroll](https://github.com/OptiKey/OptiKey/wiki/Look-to-scroll)
 * [Dynamic Keyboards](https://github.com/OptiKey/OptiKey/wiki/Creating-and-Using-Dynamic-Keyboards)
+* [Plugins](https://github.com/dptucunduva/OptiKey/wiki/Plugins)
 * [Play Minecraft](https://github.com/OptiKey/OptiKey/wiki/Play-Minecraft-with-'EyeMine')
 
 **Management console screens:**
@@ -46,6 +47,7 @@
 * [Word settings](https://github.com/OptiKey/OptiKey/wiki/Word-settings)
 * [Pointing & selecting settings](https://github.com/OptiKey/OptiKey/wiki/Pointing-&-selecting-settings)
 * [Dictionary management](https://github.com/OptiKey/OptiKey/wiki/Dictionary-management)
+* [Plugin management](https://github.com/dptucunduva/OptiKey/wiki/Plugin-Management)
 * [Other settings](https://github.com/OptiKey/OptiKey/wiki/Other-settings)
 
 **Troubleshooting:**

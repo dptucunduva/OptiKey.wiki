@@ -163,3 +163,11 @@ These keys are navigational entries used within the OptiKey layout to change bet
 </ChangeKeyboardKey>
 ```
 The *ReturnToThisKeyboard* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
+
+## PluginKeys
+
+These keys will trigger OptiKey plugins. Plugins are a simple way to extend OptiKey funcitonalities, allowing a user with basic programming knowledge to add new actions and features to a dynamic keyboard.
+
+OptiKey comes with two built-in plugins. The list of built-in plugins and how to configure them can be found in [Built-in Plugins](https://github.com/dptucunduva/OptiKey/wiki/Plugins#built-in-plugins).
+
+More information on how to develop your own plugin can be found in [Plugins](https://github.com/dptucunduva/OptiKey/wiki/Plugins).
